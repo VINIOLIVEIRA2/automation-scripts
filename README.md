@@ -23,6 +23,8 @@ time.sleep(5)
 print(pyautogui.position())
 ➡️ Isso permite mapear com precisão os campos do formulário que serão clicados durante a automação.
 
+
+2️⃣ Inicialização do Ambiente
 No bot_script.py, o PyAutoGUI é configurado com um pequeno atraso entre ações para maior estabilidade:
 pyautogui.PAUSE = 1
 Isso evita falhas causadas por execuções rápidas demais.
